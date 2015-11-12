@@ -1,13 +1,7 @@
 Welcome to the TA_Assignment wiki!
 
 Heroku Address:
-http://sheltered-forest-1349.herokuapp.com/
-
-
-http://sheltered-forest-1349.herokuapp.com/students/
-
-
-http://sheltered-forest-1349.herokuapp.com/courses/
+https://sheltered-journey-5049.herokuapp.com/
 
 # Let's write user story here
 
