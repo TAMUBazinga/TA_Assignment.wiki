@@ -1,7 +1,7 @@
 Welcome to the TA_Assignment wiki!
 
 Heroku Address:
-https://sheltered-journey-5049.herokuapp.com/
+https://ta-assign.herokuapp.com/
 
 
 ## Useful website on devlopment
