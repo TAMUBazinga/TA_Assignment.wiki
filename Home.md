@@ -3,6 +3,8 @@ Welcome to the TA_Assignment wiki!
 Heroku Address:
 https://ta-assign.herokuapp.com/
 
+https://sheltered-journey-5049.herokuapp.com/
+
 Default User Login Info
 Admin: UIN: 000000000
        Password: password
